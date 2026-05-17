@@ -1,0 +1,27 @@
+<svg width="1280" height="820" viewBox="0 0 1280 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="820" fill="#F7F4EE"/>
+  <rect x="74" y="86" width="1132" height="648" rx="18" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="2"/>
+  <text x="110" y="145" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#17202A">Executive Assistant Workflow</text>
+  <text x="110" y="184" font-family="Arial, sans-serif" font-size="18" fill="#52606D">Messages are scored, drafted, and held for human approval.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="116" y="304" width="178" height="180" rx="24" fill="#17202A"/>
+    <rect x="136" y="332" width="138" height="32" rx="8" fill="#DB5A42"/>
+    <rect x="136" y="382" width="138" height="32" rx="8" fill="#F6A03D"/>
+    <rect x="136" y="432" width="138" height="32" rx="8" fill="#2F9E77"/>
+    <text x="140" y="535" font-size="22" font-weight="700" fill="#17202A">Email, calls, texts</text>
+    <path d="M330 394H458" stroke="#8A96A3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M444 382L468 394L444 406" stroke="#8A96A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="500" y="286" width="240" height="216" rx="16" fill="#EEF8F3" stroke="#2F9E77" stroke-width="2"/>
+    <text x="540" y="346" font-size="25" font-weight="700" fill="#17664D">AI triage</text>
+    <text x="540" y="392" font-size="17" fill="#52606D">Priority</text>
+    <text x="540" y="424" font-size="17" fill="#52606D">Project</text>
+    <text x="540" y="456" font-size="17" fill="#52606D">Reply needed</text>
+    <path d="M770 394H898" stroke="#8A96A3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M884 382L908 394L884 406" stroke="#8A96A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="940" y="286" width="220" height="216" rx="16" fill="#FFF7EA" stroke="#F6A03D" stroke-width="2"/>
+    <text x="976" y="346" font-size="25" font-weight="700" fill="#5B350C">Approval</text>
+    <text x="976" y="392" font-size="17" fill="#52606D">Draft first</text>
+    <text x="976" y="424" font-size="17" fill="#52606D">Review context</text>
+    <text x="976" y="456" font-size="17" fill="#52606D">Send or revise</text>
+  </g>
+</svg>

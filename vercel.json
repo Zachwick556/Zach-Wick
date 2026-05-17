@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/job-agent/cron",
+      "schedule": "0 15 * * 1-5"
+    },
+    {
+      "path": "/api/job-agent/cron",
+      "schedule": "0 19 * * 1-5"
+    }
+  ]
+}

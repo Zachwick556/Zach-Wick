@@ -1,0 +1,36 @@
+<svg width="1280" height="820" viewBox="0 0 1280 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="820" fill="#F7F4EE"/>
+  <rect x="74" y="86" width="1132" height="648" rx="18" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="2"/>
+  <text x="110" y="145" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#17202A">BlueBox Leadership Analytics Flow</text>
+  <text x="110" y="184" font-family="Arial, sans-serif" font-size="18" fill="#52606D">Operational, sales, and marketing sources become one leadership view.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="110" y="250" width="210" height="106" rx="12" fill="#EAF3FA" stroke="#2D7DD2" stroke-width="2"/>
+    <text x="135" y="292" font-size="22" font-weight="700" fill="#12354F">Stella</text>
+    <text x="135" y="324" font-size="16" fill="#52606D">Storage history</text>
+    <rect x="110" y="388" width="210" height="106" rx="12" fill="#FDF1E2" stroke="#F6A03D" stroke-width="2"/>
+    <text x="135" y="430" font-size="22" font-weight="700" fill="#5B350C">Salesforce</text>
+    <text x="135" y="462" font-size="16" fill="#52606D">Leads + pipeline</text>
+    <rect x="110" y="526" width="210" height="106" rx="12" fill="#F0EEF9" stroke="#7C5CC4" stroke-width="2"/>
+    <text x="135" y="568" font-size="22" font-weight="700" fill="#37245C">Ad platforms</text>
+    <text x="135" y="600" font-size="16" fill="#52606D">Spend + clicks</text>
+    <path d="M350 303H510" stroke="#8A96A3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M350 441H510" stroke="#8A96A3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M350 579H510" stroke="#8A96A3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M496 291L520 303L496 315" stroke="#8A96A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M496 429L520 441L496 453" stroke="#8A96A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M496 567L520 579L496 591" stroke="#8A96A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="540" y="312" width="258" height="258" rx="16" fill="#EEF8F3" stroke="#2F9E77" stroke-width="2"/>
+    <text x="582" y="378" font-size="25" font-weight="700" fill="#17664D">Normalized</text>
+    <text x="582" y="412" font-size="25" font-weight="700" fill="#17664D">Snapshots</text>
+    <text x="582" y="462" font-size="17" fill="#52606D">Local JSON</text>
+    <text x="582" y="493" font-size="17" fill="#52606D">Supabase tables</text>
+    <text x="582" y="524" font-size="17" fill="#52606D">Freshness status</text>
+    <path d="M828 441H978" stroke="#8A96A3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M964 429L988 441L964 453" stroke="#8A96A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1012" y="276" width="146" height="330" rx="16" fill="#F9FAFB" stroke="#D8DEE6" stroke-width="2"/>
+    <text x="1041" y="342" font-size="24" font-weight="700" fill="#17202A">KPI tiles</text>
+    <text x="1041" y="394" font-size="24" font-weight="700" fill="#17202A">Charts</text>
+    <text x="1041" y="446" font-size="24" font-weight="700" fill="#17202A">Insights</text>
+    <text x="1041" y="498" font-size="24" font-weight="700" fill="#17202A">Actions</text>
+  </g>
+</svg>

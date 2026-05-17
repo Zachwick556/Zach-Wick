@@ -1,0 +1,30 @@
+<svg width="1280" height="820" viewBox="0 0 1280 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="820" fill="#F8FAFC"/>
+  <rect x="74" y="86" width="1132" height="648" rx="18" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="2"/>
+  <text x="110" y="145" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#17202A">Night-Before Dispatch Optimizer</text>
+  <text x="110" y="184" font-family="Arial, sans-serif" font-size="18" fill="#52606D">Calendar work becomes a validated, optimized, rollback-ready route plan.</text>
+  <g font-family="Arial, sans-serif" font-size="18">
+    <rect x="112" y="320" width="192" height="142" rx="14" fill="#EAF3FA" stroke="#2D7DD2" stroke-width="2"/>
+    <text x="144" y="372" font-size="24" font-weight="700" fill="#12354F">Outlook</text>
+    <text x="144" y="408" fill="#52606D">Events</text>
+    <path d="M330 391H448" stroke="#8A96A3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M434 379L458 391L434 403" stroke="#8A96A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="484" y="262" width="220" height="106" rx="14" fill="#FFF7EA" stroke="#F6A03D" stroke-width="2"/>
+    <text x="518" y="306" font-size="23" font-weight="700" fill="#5B350C">Parse work</text>
+    <text x="518" y="338" fill="#52606D">Address + type</text>
+    <rect x="484" y="414" width="220" height="106" rx="14" fill="#F0F9F4" stroke="#2F9E77" stroke-width="2"/>
+    <text x="518" y="458" font-size="23" font-weight="700" fill="#17664D">Optimize</text>
+    <text x="518" y="490" fill="#52606D">Drivers + windows</text>
+    <path d="M730 315H850" stroke="#8A96A3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M730 467H850" stroke="#8A96A3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M836 303L860 315L836 327" stroke="#8A96A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M836 455L860 467L836 479" stroke="#8A96A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="884" y="320" width="246" height="142" rx="14" fill="#FEF2F2" stroke="#DB5A42" stroke-width="2"/>
+    <text x="922" y="372" font-size="24" font-weight="700" fill="#81291D">Safety gate</text>
+    <text x="922" y="408" fill="#52606D">Stop before publish</text>
+    <path d="M1007 486V574" stroke="#8A96A3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M995 560L1007 584L1019 560" stroke="#8A96A3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="884" y="596" width="246" height="70" rx="14" fill="#F9FAFB" stroke="#D8DEE6" stroke-width="2"/>
+    <text x="922" y="640" font-size="23" font-weight="700" fill="#17202A">Publish + rollback</text>
+  </g>
+</svg>
