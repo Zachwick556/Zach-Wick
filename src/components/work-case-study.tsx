@@ -70,9 +70,9 @@ export function CaseStudyCard({ study }: { study: StudioCaseStudy }) {
   const primaryMetric = study.metrics[0];
 
   return (
-    <article className="machine-card rounded-lg p-4 sm:p-5">
-      <div className="relative flex h-full flex-col">
-        <h2 className="mb-4 min-h-[5.5rem] text-center text-lg font-semibold leading-tight text-white sm:min-h-[6rem] sm:text-xl">
+    <article className="machine-card h-full rounded-lg p-4 sm:p-5">
+      <div className="relative flex h-full flex-col gap-4">
+        <h2 className="text-center text-lg font-semibold leading-tight text-white sm:min-h-[6rem] sm:text-xl">
           {study.title}
         </h2>
 
@@ -83,27 +83,29 @@ export function CaseStudyCard({ study }: { study: StudioCaseStudy }) {
           className="aspect-[16/10]"
         />
 
-        <div className="mt-4 min-h-[8.75rem] rounded-lg border border-white/10 bg-black/25 p-3 sm:min-h-[9rem] sm:p-4">
+        <div className="rounded-lg border border-white/10 bg-black/25 p-3 sm:min-h-[9rem] sm:p-4">
           <p className="text-center text-xs font-semibold uppercase tracking-[0.16em] text-zinc-500">
             Time Saved
           </p>
-          <div className="mt-3 flex h-full flex-col justify-center">
+          <div className="mt-3 flex flex-col justify-center">
             <p className="text-center text-2xl font-semibold text-white sm:text-3xl">
               {primaryMetric.value}
             </p>
-            <p className="mt-2 min-h-[3.75rem] text-center text-xs leading-5 text-slate-400">
+            <p className="mt-2 text-center text-xs leading-5 text-slate-400 sm:min-h-[3.75rem]">
               {primaryMetric.detail}
             </p>
           </div>
         </div>
 
-        <NextLink
-          href={`/work/${study.id}`}
-          className="mt-4 inline-flex items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-100 transition hover:border-white/35 hover:bg-white/10 hover:text-white"
-        >
-          Open case study
-          <ArrowRight size={16} aria-hidden="true" />
-        </NextLink>
+        <div className="sm:mt-auto">
+          <NextLink
+            href={`/work/${study.id}`}
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-100 transition hover:border-white/35 hover:bg-white/10 hover:text-white"
+          >
+            Open case study
+            <ArrowRight size={16} aria-hidden="true" />
+          </NextLink>
+        </div>
       </div>
     </article>
   );
