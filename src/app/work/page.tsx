@@ -16,7 +16,7 @@ export default function WorkPage() {
               </h1>
             </div>
 
-            <div className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3">
+            <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {studioCaseStudies.map((study) => (
                 <CaseStudyCard key={study.id} study={study} />
               ))}
